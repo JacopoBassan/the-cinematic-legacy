@@ -14,7 +14,7 @@ REVIEWED_RELEASES = (
         "on Windows, macOS, and Linux before updating the tooling pins.",
     ),
     (
-        "Launcher", "open-goal/launcher", "v2.11.2",
+        "Launcher", "open-goal/launcher", "v2.12.0",
         "Check custom source import and validate the launcher catalog against the release's schema. "
         "Test installation and updates for all three mods with the current pinned tooling. "
         "Check that saves survive an update.",
