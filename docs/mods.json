@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "The Cinematic Legacy",
-  "lastUpdated": "2026-11-28T09:14:16Z",
+  "lastUpdated": "2026-12-14T22:27:47Z",
   "mods": {
     "jak1-cinematic-models": {
       "displayName": "Jak and Daxter: The Cinematic Legacy",
@@ -20,6 +20,18 @@
       "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-cover.webp",
       "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-card.webp",
       "versions": [
+        {
+          "version": "0.3.10",
+          "publishedDate": "2026-12-14T22:27:42Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "assets": {
+            "windows": "https://github.com/JacopoBassan/the-cinematic-legacy-jak1/releases/download/v0.3.10/windows-v0.3.10.zip",
+            "linux": "https://github.com/JacopoBassan/the-cinematic-legacy-jak1/releases/download/v0.3.10/linux-v0.3.10.tar.gz",
+            "macos": "https://github.com/JacopoBassan/the-cinematic-legacy-jak1/releases/download/v0.3.10/macos-arm64-v0.3.10.tar.gz"
+          }
+        },
         {
           "version": "0.3.9",
           "publishedDate": "2026-11-28T09:14:16Z",
@@ -160,6 +172,18 @@
       "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak2-card.webp",
       "versions": [
         {
+          "version": "0.3.10",
+          "publishedDate": "2026-12-14T22:27:45Z",
+          "supportedGames": [
+            "jak2"
+          ],
+          "assets": {
+            "windows": "https://github.com/JacopoBassan/the-cinematic-legacy-jak2/releases/download/v0.3.10/windows-v0.3.10.zip",
+            "linux": "https://github.com/JacopoBassan/the-cinematic-legacy-jak2/releases/download/v0.3.10/linux-v0.3.10.tar.gz",
+            "macos": "https://github.com/JacopoBassan/the-cinematic-legacy-jak2/releases/download/v0.3.10/macos-arm64-v0.3.10.tar.gz"
+          }
+        },
+        {
           "version": "0.3.9",
           "publishedDate": "2026-11-26T22:51:10Z",
           "supportedGames": [
@@ -298,6 +322,18 @@
       "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-cover.webp",
       "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-card.webp",
       "versions": [
+        {
+          "version": "0.3.12",
+          "publishedDate": "2026-12-14T22:27:47Z",
+          "supportedGames": [
+            "jak3"
+          ],
+          "assets": {
+            "windows": "https://github.com/JacopoBassan/the-cinematic-legacy-jak3/releases/download/v0.3.12/windows-v0.3.12.zip",
+            "linux": "https://github.com/JacopoBassan/the-cinematic-legacy-jak3/releases/download/v0.3.12/linux-v0.3.12.tar.gz",
+            "macos": "https://github.com/JacopoBassan/the-cinematic-legacy-jak3/releases/download/v0.3.12/macos-arm64-v0.3.12.tar.gz"
+          }
+        },
         {
           "version": "0.3.11",
           "publishedDate": "2026-11-26T22:51:10Z",
