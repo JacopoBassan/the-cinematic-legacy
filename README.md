@@ -19,7 +19,7 @@ Play the Jak and Daxter trilogy with Naughty Dog’s cinematic character models 
 
 ## Install
 
-Requires official OpenGOAL **v0.3.9**. For Jak 1, install vanilla Jak II in the same launcher first.
+Requires official OpenGOAL **v0.4.2**. If you’re upgrading, select v0.4.2 in **Settings > Versions** and rebuild each vanilla game before updating the mod. For Jak 1, install vanilla Jak II in the same launcher first.
 
 1. Install the vanilla game in [OpenGOAL Launcher](https://opengoal.dev), then close the game.
 2. Open **Settings > Mods**, paste this source URL, and press **Add**:
@@ -55,7 +55,7 @@ The installer builds the replacements from your installed game files. No game mo
 </tbody>
 </table>
 
-Gameplay checks cover selected scenes and animations.
+Gameplay checks cover selected scenes and animations. The v0.4.2 update was tested in game on Windows with PAL discs. The macOS and Linux gameplay checks used earlier tooling.
 
 **Saves:** Vanilla OpenGOAL saves are not imported automatically. You can copy your existing progress into the mod’s save folder and keep the original. [How to copy your saves](docs/copy-saves.md).
 
