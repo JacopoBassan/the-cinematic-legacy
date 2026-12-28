@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "launcher": {
     "baseline": "v2.13.1",
-    "patches": []
+    "patches": ["v2.13.2"]
   },
   "tooling": {
     "index": "tooling/0.4.3.json",
