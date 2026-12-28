@@ -6,6 +6,8 @@ on:
     paths:
       - .github/scripts/check_opengoal_updates.py
       - .github/workflows/check-opengoal-updates.yml
+      - docs/compatibility.json
+      - 'docs/tooling/*.json'
   schedule:
     - cron: '37 6 * * *'
   workflow_dispatch:

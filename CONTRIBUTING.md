@@ -12,9 +12,12 @@ Each game repository holds its own installer builds and releases.
 
 ## OpenGOAL updates
 
-The **Check OpenGOAL updates** workflow checks stable releases of the tooling and Launcher daily on GitHub. Run it manually from Actions for an immediate check. Each new version gets one compatibility issue assigned to the hub owner.
+The **Check OpenGOAL updates** workflow checks stable releases of the tooling and Launcher daily on GitHub and when the compatibility list changes. Run it manually from Actions for an immediate check. Each new version that needs review gets one issue assigned to the hub owner.
 
-Use the issue to record which installers and game builds work with the new release. Change the supported pins only after verification. Record the reviewed tag in [the check script](.github/scripts/check_opengoal_updates.py) when the review is complete.
+Record the results in the issue before changing support. Use [the compatibility settings](docs/compatibility.json) for both release series. A patch approval covers only that exact tag.
+
+- For **Launcher**, add the verified tag to `launcher.patches`. For a new release series, set `launcher.baseline` to the verified tag and clear the previous patches.
+- For **tooling**, add verified patches to the list used by the installers. When all three games ship a new baseline, update `tooling.index` and check `tooling.files` against the new packages. Keep older lists available to existing installations.
 
 ### Compatible tooling patches
 

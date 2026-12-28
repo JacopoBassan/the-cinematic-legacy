@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "launcher": {
+    "baseline": "v2.13.1",
+    "patches": []
+  },
+  "tooling": {
+    "index": "tooling/0.4.3.json",
+    "files": {
+      "windows-x64": [
+        "avcodec-63.dll",
+        "avformat-63.dll",
+        "avutil-61.dll",
+        "extractor.exe",
+        "gk.exe",
+        "goalc.exe"
+      ],
+      "linux-x64": [
+        "extractor",
+        "gk",
+        "goalc",
+        "libavcodec.so.63",
+        "libavformat.so.63",
+        "libavutil.so.61"
+      ],
+      "macos-arm64": [
+        "extractor",
+        "gk",
+        "goalc",
+        "libavcodec.63.dylib",
+        "libavformat.63.dylib",
+        "libavutil.61.dylib"
+      ]
+    }
+  }
+}
