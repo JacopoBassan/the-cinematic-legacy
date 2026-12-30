@@ -1,26 +1,26 @@
 {
   "imageGeneration": false,
-  "composition": "Original left; cinematic right. Same crop and scale for both variants.",
-  "resizing": "Downscale only, Lanczos; the same scale is applied to both panels in each output.",
-  "encoding": "Gallery comparisons use progressive JPEG at quality 94 with full color resolution. Launcher artwork uses lossless WebP.",
+  "composition": "Original models on the left and cinematic models on the right. The gallery comparisons use in-game screenshots. The banners, cards and covers use textured model renders.",
+  "resizing": "Use the same framing and scale for each pair. The gallery comparisons use Lanczos downscaling.",
+  "encoding": "Gallery comparisons and banners use progressive JPEG at quality 94 with full color resolution. Launcher artwork uses lossless WebP.",
   "layout": {
-    "backgroundRGB": [
-      16,
-      24,
-      32
-    ],
-    "labelRGB": [
-      220,
-      226,
-      233
-    ],
-    "font": "Arial",
-    "labels": [
-      "Original",
-      "Cinematic"
-    ],
-    "jak3Sizes": {
-      "comparison": [
+    "comparison": {
+      "backgroundRGB": [
+        16,
+        24,
+        32
+      ],
+      "labelRGB": [
+        220,
+        226,
+        233
+      ],
+      "font": "Arial",
+      "labels": [
+        "Original",
+        "Cinematic"
+      ],
+      "jak3Sizes": [
         640,
         640,
         8,
@@ -30,32 +30,12 @@
         56,
         612
       ],
-      "card": [
-        320,
-        400,
-        4,
-        4,
-        24,
-        12,
-        40,
-        376
+      "updatedGames": [
+        "jak1",
+        "jak2"
       ],
-      "cover": [
-        1280,
-        720,
-        8,
-        8,
-        36,
-        24,
-        62,
-        688
-      ]
+      "jak1Jak2Composition": "Uniformly fit the complete paired source panels inside equal panes; no stretching or independent character scaling."
     },
-    "updatedGames": [
-      "jak1",
-      "jak2"
-    ],
-    "jak1Jak2Composition": "Uniformly fit the complete paired source panels inside equal panes; no stretching or independent character scaling.",
     "outputDimensions": {
       "comparison": [
         640,
@@ -68,6 +48,10 @@
       "cover": [
         1280,
         720
+      ],
+      "banner": [
+        1920,
+        544
       ]
     }
   },
@@ -175,47 +159,8 @@
             320,
             400
           ],
-          "sharedScale": 0.35,
-          "sharedSourcePanelDimensions": [
-            440,
-            820
-          ],
-          "resizedPanelDimensions": [
-            154,
-            287
-          ],
-          "placements": [
-            {
-              "variant": "original",
-              "destinationRect": [
-                4,
-                68,
-                158,
-                355
-              ]
-            },
-            {
-              "variant": "cinematic",
-              "destinationRect": [
-                162,
-                68,
-                316,
-                355
-              ]
-            }
-          ],
-          "backgroundRGB": [
-            16,
-            24,
-            32
-          ],
-          "header": 36,
-          "gap": 4,
-          "margin": 4,
-          "bottomMargin": 12,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "6d557599dc247aa284ce0dd8172b2b2673a5262d9e1dead961134ecb863ce1a9",
-          "bytes": 138360
+          "sha256": "5c93b3252959fc12218416abf8f556bd162318ee38b5caf0800c0414b3e3856a",
+          "bytes": 117152
         },
         "cover": {
           "file": "jak1-cover.webp",
@@ -223,47 +168,8 @@
             1280,
             720
           ],
-          "sharedScale": 0.7853658536585366,
-          "sharedSourcePanelDimensions": [
-            440,
-            820
-          ],
-          "resizedPanelDimensions": [
-            346,
-            644
-          ],
-          "placements": [
-            {
-              "variant": "original",
-              "destinationRect": [
-                149,
-                48,
-                495,
-                692
-              ]
-            },
-            {
-              "variant": "cinematic",
-              "destinationRect": [
-                785,
-                48,
-                1131,
-                692
-              ]
-            }
-          ],
-          "backgroundRGB": [
-            16,
-            24,
-            32
-          ],
-          "header": 48,
-          "gap": 8,
-          "margin": 8,
-          "bottomMargin": 28,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "479173688b6aa6dd543d91620d9f473d484e3ef219f392e16a5c7c647825dea3",
-          "bytes": 561278
+          "sha256": "81ab6c243e23b871e4a7a8aafba511c9bfa4da695bba83d0bd4ebf7094f7d325",
+          "bytes": 561266
         }
       },
       "captureBuild": {
@@ -272,6 +178,16 @@
         "rigSourceSha256": "bdb068794ed9a8060779dc22fd01cd885120937f6574f1cb744ce71338cd7687",
         "jakPrototypeSha256": "cfa9c3da73d60872caf3caec745ff8e0c4814201638b7e649e35d3b20c47d82f",
         "cinematicGameFr3Sha256": "d397fdb1a8ca8c23104ac66d31b616312c50912ec56d736223351482cdaaa1aa"
+      },
+      "renderSha256": {
+        "jak": {
+          "original": "6e821edc312265262fd68d0787ce67ce1462042d239a8437210a5f6241deca2b",
+          "cinematic": "ed6a1a96cc5d6eac4708e40a35b25d9968db90d9a7f4c22b005cbb892fbcafa7"
+        },
+        "daxter": {
+          "original": "11ef16890deb6d5b41de52a7ebbf010c361044f65ae5115b88e34b79aa1713bb",
+          "cinematic": "b8aa30c98975f9d998ce5d6b85074818e30c97419c6654b1294d99edb3c63278"
+        }
       }
     },
     "jak2": {
@@ -376,47 +292,8 @@
             320,
             400
           ],
-          "sharedScale": 0.29056603773584905,
-          "sharedSourcePanelDimensions": [
-            530,
-            930
-          ],
-          "resizedPanelDimensions": [
-            154,
-            270
-          ],
-          "placements": [
-            {
-              "variant": "original",
-              "destinationRect": [
-                4,
-                77,
-                158,
-                347
-              ]
-            },
-            {
-              "variant": "cinematic",
-              "destinationRect": [
-                162,
-                77,
-                316,
-                347
-              ]
-            }
-          ],
-          "backgroundRGB": [
-            16,
-            24,
-            32
-          ],
-          "header": 36,
-          "gap": 4,
-          "margin": 4,
-          "bottomMargin": 12,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "af920bd02719a7e19699f8922baee7f9adcceac3f275d98210e980a71910e0a8",
-          "bytes": 105602
+          "sha256": "fa36a8ea4fbddc45881bae7110ba5b5bc501ed716592cd6d1eba46d9f9336598",
+          "bytes": 129628
         },
         "cover": {
           "file": "jak2-cover.webp",
@@ -424,47 +301,18 @@
             1280,
             720
           ],
-          "sharedScale": 0.6924731182795699,
-          "sharedSourcePanelDimensions": [
-            530,
-            930
-          ],
-          "resizedPanelDimensions": [
-            367,
-            644
-          ],
-          "placements": [
-            {
-              "variant": "original",
-              "destinationRect": [
-                138,
-                48,
-                505,
-                692
-              ]
-            },
-            {
-              "variant": "cinematic",
-              "destinationRect": [
-                774,
-                48,
-                1141,
-                692
-              ]
-            }
-          ],
-          "backgroundRGB": [
-            16,
-            24,
-            32
-          ],
-          "header": 48,
-          "gap": 8,
-          "margin": 8,
-          "bottomMargin": 28,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "385677caebc9ac12aa3d95b5376bec508fdb5c9ece9d7311ccdbc8cafc7a562b",
-          "bytes": 486010
+          "sha256": "d4d4a0593571ee5b2e8e885db30ca2b89ad306adac3a5bc8a3d7b5007992a81b",
+          "bytes": 650776
+        }
+      },
+      "renderSha256": {
+        "jak": {
+          "original": "df393d46c8874f2904c8d3de36898dda5cf01651e63d9eff34e81519176322e8",
+          "cinematic": "d6ab60facf124f3d758933211db32393592fb43a3319f93a5b3756d104d038c2"
+        },
+        "daxter": {
+          "original": "19a921e71498cd9b653ff7500d0c5f038838e2a508598879f4e12a8cf2ce8a4d",
+          "cinematic": "b8aa30c98975f9d998ce5d6b85074818e30c97419c6654b1294d99edb3c63278"
         }
       }
     },
@@ -526,18 +374,8 @@
             320,
             400
           ],
-          "sharedSourceCrop": [
-            774.5,
-            82.28571428571428,
-            1137.5,
-            959.1428571428571
-          ],
-          "sharedScale": 0.42424242424242425,
-          "subjectTop": 40,
-          "bootBaseline": 376,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "44d0f8dee5eec942cde64eb69e4d2a9da0892f4175dcd4005c343c2d0c307714",
-          "bytes": 167074
+          "sha256": "95c6d78c5aad8514ef71da5f6a224cc815a7ef381d0720cef6990a275cc4bd10",
+          "bytes": 135362
         },
         "cover": {
           "file": "jak3-cover.webp",
@@ -545,21 +383,36 @@
             1280,
             720
           ],
-          "sharedSourceCrop": [
-            558.7348242811502,
-            87.10543130990416,
-            1353.2651757188498,
-            942.3642172523961
-          ],
-          "sharedScale": 0.7904040404040404,
-          "subjectTop": 62,
-          "bootBaseline": 688,
-          "decodedPixelsMatchCompositionExactly": true,
-          "sha256": "38646b6d33ac2edb2373d73d89d4592a2118cd49b45c6b3db9569b013474a4c1",
-          "bytes": 980218
+          "sha256": "77e881411bcbaf558aa6c476b392401a63dc5f0cb2ea1561d39591c6406ae87c",
+          "bytes": 663878
+        }
+      },
+      "renderSha256": {
+        "jak": {
+          "original": "18d30b5191562f553d32e6fb57e45376e5c393d27fd7221decdc6d412d0b0fd9",
+          "cinematic": "8d91a12f40a627559e861ecef3df358de7da17a0979c00b0b096e772ca4bb1c6"
+        },
+        "daxter": {
+          "original": "dc1535155c1b2a99836518b21dcae1afae49c5dc363380b418d82f4e378cac2d",
+          "cinematic": "95087e571425cb01d1c8a233b025937fa08aafd6b057b009b719134f1007e677"
         }
       }
     }
   },
-  "colorAdjustments": false
+  "colorAdjustments": false,
+  "banner": {
+    "file": "banner.jpg",
+    "dimensions": [
+      1920,
+      544
+    ],
+    "sha256": "ee6dea49305623e3a96a82b5bacaab68330216a4b97aa63b7fbb9d3b539f4282",
+    "bytes": 370266,
+    "subjects": [
+      "jak1",
+      "jak2",
+      "jak3",
+      "jak3-daxter"
+    ]
+  }
 }

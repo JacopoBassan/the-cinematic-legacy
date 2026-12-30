@@ -1,4 +1,4 @@
-# The Cinematic Legacy
+![The Cinematic Legacy. Original Jak and Daxter models on the left, cinematic models on the right across all three games.](artwork/banner.jpg)
 
 Play the Jak and Daxter trilogy with Naughty Dog’s cinematic character models during normal gameplay.
 

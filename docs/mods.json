@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "sourceName": "The Cinematic Legacy",
-  "lastUpdated": "2026-12-26T20:45:41Z",
+  "lastUpdated": "2026-12-30T09:34:20Z",
   "mods": {
     "jak1-cinematic-models": {
       "displayName": "Jak and Daxter: The Cinematic Legacy",
@@ -17,8 +17,8 @@
         "jak1"
       ],
       "websiteUrl": "https://github.com/JacopoBassan/the-cinematic-legacy-jak1",
-      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-cover.webp",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-card.webp",
+      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-cover.webp?v=81ab6c243e23",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak1-card.webp?v=5c93b3252959",
       "versions": [
         {
           "version": "0.3.12",
@@ -192,8 +192,8 @@
         "jak2"
       ],
       "websiteUrl": "https://github.com/JacopoBassan/the-cinematic-legacy-jak2",
-      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak2-cover.webp",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak2-card.webp",
+      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak2-cover.webp?v=d4d4a0593571",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak2-card.webp?v=fa36a8ea4fbd",
       "versions": [
         {
           "version": "0.3.12",
@@ -367,8 +367,8 @@
         "jak3"
       ],
       "websiteUrl": "https://github.com/JacopoBassan/the-cinematic-legacy-jak3",
-      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-cover.webp",
-      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-card.webp",
+      "coverArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-cover.webp?v=77e881411bcb",
+      "thumbnailArtUrl": "https://raw.githubusercontent.com/JacopoBassan/the-cinematic-legacy/main/artwork/jak3-card.webp?v=95c6d78c5aad",
       "versions": [
         {
           "version": "0.3.14",
